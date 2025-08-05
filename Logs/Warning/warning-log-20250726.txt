@@ -1,0 +1,11 @@
+[10:07:21 ERR] An error occurred while sending ZNS message.
+System.FormatException: String '11:08 24/07/2025' was not recognized as a valid DateTime.
+   at System.DateTimeParse.Parse(ReadOnlySpan`1 s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   at System.DateTime.Parse(String s)
+   at OmiZns.Services.ZnsService.SendZnsAsycn(TicketRequestModel request) in E:\SourceCode\OmiZns\Services\ZnsService.cs:line 91
+[10:17:59 ERR] ❌ ZNS failed: -124 - Access token invalid
+[10:18:35 ERR] ❌ ZNS failed: -124 - Access token invalid
+[10:22:08 ERR] ❌ ZNS failed: -108 - Phone number invalid
+[10:23:28 ERR] ❌ ZNS failed: -108 - Phone number invalid
+[10:23:34 ERR] ❌ ZNS failed: -108 - Phone number invalid
+[10:25:18 ERR] ❌ ZNS failed: -108 - Phone number invalid

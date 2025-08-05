@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OmiZns", "OmiZns.csproj", "{BBAEA086-2ED9-494C-BE80-C36AAC53BE8B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBAEA086-2ED9-494C-BE80-C36AAC53BE8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBAEA086-2ED9-494C-BE80-C36AAC53BE8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBAEA086-2ED9-494C-BE80-C36AAC53BE8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBAEA086-2ED9-494C-BE80-C36AAC53BE8B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3BCFCB47-FA47-470A-BBDE-271D85B52D8C}
+	EndGlobalSection
+EndGlobal

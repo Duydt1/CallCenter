@@ -1,0 +1,48 @@
+[11:56:38 INF] Now listening on: https://localhost:7053
+[11:56:38 INF] Now listening on: http://localhost:5270
+[11:56:38 INF] Application started. Press Ctrl+C to shut down.
+[11:56:38 INF] Hosting environment: Development
+[11:56:38 INF] Content root path: E:\SourceCode\OmiZns
+[11:56:39 INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+[11:56:40 INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 285.1543ms
+[11:56:40 INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+[11:56:40 INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+[11:56:40 INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13748 application/javascript; charset=utf-8 12.8571ms
+[11:56:40 INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 64.8009ms
+[11:56:40 INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+[11:56:40 INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.5326ms
+[11:57:12 INF] Now listening on: https://localhost:7053
+[11:57:12 INF] Now listening on: http://localhost:5270
+[11:57:13 INF] Application started. Press Ctrl+C to shut down.
+[11:57:13 INF] Hosting environment: Development
+[11:57:13 INF] Content root path: E:\SourceCode\OmiZns
+[11:57:13 INF] Request starting HTTP/2 GET https://localhost:7053/swagger/index.html - null null
+[11:57:13 INF] Request finished HTTP/2 GET https://localhost:7053/swagger/index.html - 200 null text/html;charset=utf-8 243.7515ms
+[11:57:13 INF] Request starting HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - null null
+[11:57:13 INF] Request starting HTTP/2 GET https://localhost:7053/_vs/browserLink - null null
+[11:57:13 INF] Request finished HTTP/2 GET https://localhost:7053/_framework/aspnetcore-browser-refresh.js - 200 13748 application/javascript; charset=utf-8 10.647ms
+[11:57:13 INF] Request finished HTTP/2 GET https://localhost:7053/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.2627ms
+[11:57:14 INF] Request starting HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - null null
+[11:57:14 INF] Request finished HTTP/2 GET https://localhost:7053/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 17.3351ms
+[11:57:54 INF] Request starting HTTP/2 POST https://localhost:7053/api/OmiZns/SendZns - application/json 502
+[11:57:54 INF] Executing endpoint 'OmiZns.Controllers.OmiZnsController.SendZns (OmiZns)'
+[11:57:54 INF] Route matched with {action = "SendZns", controller = "OmiZns"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[OmiZns.Models.Responses.TicketResponseModel]] SendZns(OmiZns.Models.Requests.TicketRequestModel) on controller OmiZns.Controllers.OmiZnsController (OmiZns).
+[11:57:54 INF] Received request to send ZNS message. Request:{"Status":"Cần bổ sung","Name":"Test","Topic":"Test","CurrentType":"Test 01","Description":"Dev Test","ProfileCode":"00003","CustomerName":"Tùng Duy (Dev)","CustomerPhone":"0328333662","ReceivedDate":"11:08 24/07/2025","ExpectedCompletionDate":"11:08 26/07/2025","ReceiveAddress":"136 Phạm Văn Đồng","AdditionalNote":"Thích bổ sung gì thì bổ sung","AdditionalAddress":"136 Phạm Văn Đồng, Xuân Đỉnh","CancellationReason":"Thích thì huỷ","ContactInformation":"0328888888"}
+[11:58:21 INF] Start processing HTTP request GET https://app.trananh.org/SMS/rest/api/GetZaloToken?oaid=1181173333010344135
+[11:58:21 INF] Sending HTTP request GET https://app.trananh.org/SMS/rest/api/GetZaloToken?oaid=1181173333010344135
+[11:58:22 INF] Received HTTP response headers after 235.7691ms - 200
+[11:58:22 INF] End processing HTTP request after 249.2311ms - 200
+[11:58:27 INF] Start processing HTTP request POST https://business.openapi.zalo.me/message/template
+[11:58:27 INF] Sending HTTP request POST https://business.openapi.zalo.me/message/template
+[11:58:27 INF] Received HTTP response headers after 269.6112ms - 200
+[11:58:27 INF] End processing HTTP request after 275.3064ms - 200
+[11:58:43 INF] ✅ ZNS sent successfully!
+[11:58:45 INF] Executed DbCommand (119ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = DateTime2), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (Size = 4000), @p10='?' (DbType = DateTime2), @p11='?' (Size = 4000), @p12='?' (Size = 4000), @p13='?' (Size = 4000), @p14='?' (DbType = DateTime2), @p15='?' (Size = 4000), @p16='?' (Size = 4000), @p17='?' (DbType = DateTime2), @p18='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Tickets] ([Id], [AdditionalAddress], [AdditionalNote], [CancellationReason], [ContactInformation], [CreatedAt], [CurrentType], [CustomerName], [CustomerPhone], [Description], [ExpectedCompletionDate], [Name], [ProfileCode], [ReceiveAddress], [ReceivedDate], [Status], [Topic], [UpdatedAt], [ZnsMessageId])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18);
+[11:58:45 INF] Executing ObjectResult, writing value of type 'OmiZns.Models.Responses.TicketResponseModel'.
+[11:58:45 INF] Executed action OmiZns.Controllers.OmiZnsController.SendZns (OmiZns) in 53523.6026ms
+[11:58:45 INF] Executed endpoint 'OmiZns.Controllers.OmiZnsController.SendZns (OmiZns)'
+[11:58:45 INF] Request finished HTTP/2 POST https://localhost:7053/api/OmiZns/SendZns - 200 null application/json; charset=utf-8 53622.4324ms

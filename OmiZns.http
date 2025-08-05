@@ -1,0 +1,6 @@
+@OmiZns_HostAddress = http://localhost:5270
+
+GET {{OmiZns_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

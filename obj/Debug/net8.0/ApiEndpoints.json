@@ -1,0 +1,48 @@
+[
+  {
+    "ContainingType": "OmiZns.Controllers.OmiZnsController",
+    "Method": "Get",
+    "RelativePath": "api/OmiZns",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OmiZns.Controllers.OmiZnsController",
+    "Method": "SendZns",
+    "RelativePath": "api/OmiZns/SendZns",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "OmiZns.Models.Requests.TicketRequestModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "OmiZns.Models.Responses.TicketResponseModel",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
